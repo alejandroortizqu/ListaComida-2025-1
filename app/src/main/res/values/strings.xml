@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Lista Comida</string>
+    <string name="desayuno">Desayunos en Familia</string>
+    <string name="hamburguer">Hamburguesa extra grande</string>
+    <string name="pizza">Pizzas a la Orden</string>
+    <string name="postre">Disfruta de los postres</string>
+    <string name="pozole">Cualquier dia es noche Mexicana con un rico Pozole</string>
+    <string name="tacos">Tacos de Guisado</string>
+    <string name="costoDesayuno">249.99</string>
+    <string name="costoHamburger">239.99</string>
+    <string name="costoPizza">199.99</string>
+    <string name="costoPostre">99.99</string>
+    <string name="costoPozole">179.99</string>
+    <string name="costoTacos">99.99</string>
+
+</resources>
